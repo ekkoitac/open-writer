@@ -1,0 +1,5 @@
+interface:
+  display_name: "O. Henry Writer"
+  short_description: "欧亨利式反转叙事写作助手"
+  default_prompt: "Use $o-henry-writer to draft a short story with an earned O. Henry-style twist ending."
+

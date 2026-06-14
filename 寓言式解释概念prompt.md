@@ -1,0 +1,4 @@
+Try to identify a somewhat niche principle or idea from the discipline of economics. This should be a principle or idea that early undergraduates wouldn't have heard of but late graduate students would have. It should be a relatively obscure but interesting and useful to know about nonetheless. Once you have identified such a principle, think of a story that could be used to illustrate your chosen principle. This should be an illustrative 3 paragraph story that would fully explain the principle or idea you've chosen but without naming the principle or idea itself. You can then name the principle or idea at the end of the story and explain it and how it is illustrated by the story in a single paragraph.
+
+### 中文
+尝试从经济学领域中识别一个相对小众的原则或思想。这个原则或思想应该是本科生早期未曾听闻，但高年级研究生会了解的。它应该相对晦涩，但仍然有趣且值得了解。一旦你确定了这样一个原则，构思一个故事来阐释你所选的原则。这应该是一个三段式的说明性故事，它能充分解释你所选的原则或思想，但无需直接点明该原则或思想的名称。然后，你可以在故事的结尾命名该原则或思想，并用一个段落解释它以及故事如何阐释了它。
